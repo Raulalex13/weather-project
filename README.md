@@ -4,4 +4,5 @@ The App will show the current weather and the forcast for next 5 days
  When we open the app via link down there, we will have a dropdown button that will let us choose one of those 5 cities and show us the information about weather that will get from Open Weather API.
 
 
-[View the app here](https://weather-project-raul.netlify.app/)
+[https://weather-project-raul.netlify.app/](https://weather-project-raul.netlify.app/)
+
